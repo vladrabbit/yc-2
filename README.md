@@ -40,7 +40,7 @@
 
  - проверка
 
- ![SCR-1]()
+ ![SCR-1](https://github.com/vladrabbit/yc-2/blob/main/SCR/1.png)
 
 2. Файл лежит в бакете
 
@@ -56,43 +56,43 @@
 
  - Изображение доступно по [ссылке](https://blade-lamp-bucket.storage.yandexcloud.net/myimage.jpg)
 
- ![SCR-2]()
+ ![SCR-2](https://github.com/vladrabbit/yc-2/blob/main/SCR/2.png)
 
 4. Instance Group работает
 
  - Скриншот команды проверки
 
- ![SCR-3]()
+ ![SCR-3](https://github.com/vladrabbit/yc-2/blob/main/SCR/3.png)
 
 5. Балансировщик создан
 
  - Скриншот проверки
 
- ![SCR-4]()
+ ![SCR-4](https://github.com/vladrabbit/yc-2/blob/main/SCR/4.png)
 
 6. Страница открывается через балансировщик
 
  - Скриншот проверки
 
- ![SCR-5]()
+ ![SCR-5](https://github.com/vladrabbit/yc-2/blob/main/SCR/5.png)
 
 7. Проверка отказоустойчивости 
 
  - Удаление ВМ
 
- ![SCR-6]()
+ ![SCR-6](https://github.com/vladrabbit/yc-2/blob/main/SCR/6.png)
 
 8. Проверка восстановления
 
  - Скриншот проверки
 
- ![SCR-7]()
- ![SCR-8]()
- ![SCR-9]()
+ ![SCR-7](https://github.com/vladrabbit/yc-2/blob/main/SCR/7.png)
+ ![SCR-8](https://github.com/vladrabbit/yc-2/blob/main/SCR/8.png)
+ ![SCR-9](https://github.com/vladrabbit/yc-2/blob/main/SCR/9.png)
 
 
 9. Страница открывается через балансировщик
 
 - Скриншот проверки
 
- ![SCR-10]()
+ ![SCR-10](https://github.com/vladrabbit/yc-2/blob/main/SCR/10.png)
